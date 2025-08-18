@@ -1,0 +1,213 @@
+/* MAIN PAGE STYLES */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+body {
+  text-align: center;
+}
+
+.page-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin: 2rem 0;
+  text-align: center;
+}
+
+/* COUNTER CONTAINER STYLES */
+.counters-container {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 0 30px;
+}
+
+/* COUNTER BOX STYLES */
+.class-counter {
+  width: 400px;
+  padding: 2.5rem;
+  border-radius: 20px;
+  background: linear-gradient(145deg, #ffffff, #f8fafc);
+  box-shadow: 
+    8px 8px 16px #d1d9e6,
+    -8px -8px 16px #ffffff;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+  text-align: center; /* Ensures all content is centered */
+}
+
+.class-counter::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+}
+
+/* HEADING STYLES */
+.class-counter h1 {
+  color: #1e293b;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin: 0 auto 2rem; /* Centered with margin */
+  text-align: center;
+  width: 100%;
+}
+
+.class-counter h2 {
+  font-size: 4.5rem;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin: 1.5rem auto 2rem; /* Centered with margin */
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.05);
+  width: 100%;
+}
+
+/* BUTTON STYLES */
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 2.5rem;
+}
+
+.class-counter button {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 140px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  box-shadow: 
+    4px 4px 8px rgba(0, 0, 0, 0.1),
+    -4px -4px 8px rgba(255, 255, 255, 0.8);
+}
+
+.class-counter::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+}
+
+.class-counter:hover {
+  transform: translateY(-5px);
+  box-shadow: 
+    12px 12px 24px #d1d9e6,
+    -12px -12px 24px #ffffff;
+}
+
+.class-counter h1 {
+  color: #1e293b;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  text-align: center;
+  position: relative;
+  display: inline-block;
+}
+
+.class-counter h2 {
+  font-size: 4.5rem;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin: 1.5rem 0 2rem;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.buttons-container {
+  display: flex;
+  justify-content: center;
+  gap: 40px; /* Large gap between buttons */
+  margin-top: 2.5rem;
+}
+
+.class-counter button {
+  padding: 1rem 2rem;
+  border: none;
+  border-radius: 12px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 140px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  box-shadow: 
+    4px 4px 8px rgba(0, 0, 0, 0.1),
+    -4px -4px 8px rgba(255, 255, 255, 0.8);
+}
+
+.class-counter button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  transition: all 0.4s ease;
+}
+
+.class-counter button:first-child {
+  color: white;
+}
+
+.class-counter button:first-child::before {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+}
+
+.class-counter button:last-child {
+  color: #334155;
+}
+
+.class-counter button:last-child::before {
+  background: linear-gradient(135deg, #e0e7ff, #f0f9ff);
+}
+
+.class-counter button:hover {
+  transform: translateY(-3px);
+  box-shadow: 
+    6px 6px 12px rgba(0, 0, 0, 0.15),
+    -6px -6px 12px rgba(255, 255, 255, 0.9);
+}
+
+.class-counter button:first-child:hover::before {
+  background: linear-gradient(135deg, #2563eb, #4f46e5);
+}
+
+.class-counter button:last-child:hover::before {
+  background: linear-gradient(135deg, #d4dcfa, #e0f2fe);
+}
+
+.class-counter button:active {
+  transform: translateY(1px);
+}
+
+.class-counter button span {
+  position: relative;
+  z-index: 2;
+}
